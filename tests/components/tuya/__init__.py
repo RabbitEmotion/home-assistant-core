@@ -368,6 +368,12 @@ DEVICE_MOCKS = {
         # https://github.com/home-assistant/core/issues/138372
         Platform.SENSOR,
     ],
+    "fan_klassfan_ouray_with_light": [
+        # https://github.com/home-assistant/core/issues/138372
+        Platform.LIGHT,
+        Platform.FAN,
+        Platform.SELECT,
+    ],
 }
 
 
